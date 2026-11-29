@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [5.0.2] - 2026-11-29
+### Security
+- Development Ruby is 3.4.13 (was 3.4.12), which fixes GHSA-3p8q-wmhx-vm2w, GHSA-7x2q-68qv-6p8x and
+  GHSA-34m4-m9fh-gqp5. No change to the gem's code or dependencies.
+
 ## [5.0.1] - 2026-11-17
 ### Fixed
 - Requests fail with `OAuth::Error` (cross-origin URI not permitted) when the bundle resolves oauth 1.1.9,
